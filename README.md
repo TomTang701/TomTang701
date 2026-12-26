@@ -60,6 +60,23 @@ An unofficial local-first Windows 11 companion for Codex activity and rate limit
 
 `Python` `Tkinter` `JSON-RPC` `PyInstaller` `CI/CD`
 
+## Project previews
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/TomTang701/resume-growth-coach#user-interface-walkthrough"><img width="340" src="https://raw.githubusercontent.com/TomTang701/resume-growth-coach/main/docs/images/02-analysis-results.png" alt="Resume Growth Coach: sanitized analysis results"></a>
+      <br><strong>Resume Growth Coach</strong><br><sub>Explainable AI analysis · sanitized demo</sub>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/TomTang701/codex-windows-status-pet#current-v110-ui-screenshots"><img width="230" src="https://raw.githubusercontent.com/TomTang701/codex-windows-status-pet/main/docs/assets/readme/en/settings.png" alt="Codex Windows Status Pet settings screen"></a>
+      <br><strong>Codex Windows Status Pet</strong><br><sub>Windows desktop interface · settings</sub>
+    </td>
+  </tr>
+</table>
+
+For a closer look at engineering quality, [Team Job Workflow's verification process](https://github.com/TomTang701/team-job-workflow#verification) records test, build, Docker, and exact-commit CI evidence. [Resume Growth Coach](https://github.com/TomTang701/resume-growth-coach#resume-evidence-gate) checks this evidence before drafting resume bullets.
+
 ## Additional engineering work
 
 - [iPhone Mirroring for Windows](https://github.com/TomTang701/Iphone_Mirroring) — Windows distribution and packaging work based on RPiPlay, including portable GStreamer dependencies and audio/video synchronization fixes.
