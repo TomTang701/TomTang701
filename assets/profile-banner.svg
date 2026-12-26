@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="246" viewBox="0 0 1000 246" role="img" aria-labelledby="title desc">
+<title id="title">Tom Tang — Software Engineer, Backend and Applied AI</title><desc id="desc">A deep navy technical banner with subtle teal architecture nodes and Georgia Tech MSCS, class of 2027.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B172A"/><stop offset="1" stop-color="#17394D"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#36D6C3"/><stop offset="1" stop-color="#72A9F8"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M 36 0 L 0 0 0 36" fill="none" stroke="#9EC8E0" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <clipPath id="clip"><rect width="1000" height="246" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="1000" height="246" fill="url(#bg)"/><rect width="1000" height="246" fill="url(#grid)"/>
+  <circle cx="878" cy="124" r="103" fill="none" stroke="#60D8D4" stroke-opacity=".12"/>
+  <circle cx="878" cy="124" r="77" fill="none" stroke="#60D8D4" stroke-opacity=".13"/>
+  <g fill="none" stroke="#55C6CE" stroke-opacity=".52" stroke-width="2">
+   <path d="M722 60 H779 L816 97 H866"/><path d="M722 183 H779 L816 146 H866"/><path d="M866 97 V146"/><path d="M866 122 H922 L950 94"/><path d="M866 122 H922 L950 151"/>
+  </g>
+  <g fill="#12374A" stroke="#73DFD7" stroke-width="2"><rect x="704" y="42" width="36" height="36" rx="7"/><rect x="704" y="165" width="36" height="36" rx="7"/><rect x="846" y="102" width="40" height="40" rx="8"/><circle cx="952" cy="92" r="8"/><circle cx="952" cy="153" r="8"/></g>
+  <g fill="none" stroke="#B3F4EA" stroke-width="2" stroke-linecap="round"><path d="M714 54l-6 6 6 6m16-12 6 6-6 6"/><path d="M714 176h16m-16 6h16m-16 6h16"/><path d="M857 123h18m-9-9v18"/></g>
+  <rect x="48" y="36" width="82" height="4" rx="2" fill="url(#accent)"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+   <text x="48" y="66" font-size="14" letter-spacing="2.2" font-weight="700" fill="#99E6DE">ENGINEERING PORTFOLIO</text>
+   <text x="45" y="129" font-size="58" font-weight="750" fill="#F4F8FC">Tom Tang</text>
+   <text x="49" y="166" font-size="24" font-weight="600" fill="#BFD9EA">Software Engineer · Backend &amp; Applied AI</text>
+   <text x="49" y="201" font-size="17" fill="#9EC8DB">Georgia Tech MSCS 2027  ·  San Francisco Bay Area</text>
+  </g>
+</g></svg>
