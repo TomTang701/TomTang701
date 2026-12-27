@@ -66,10 +66,10 @@ An unofficial local-first Windows 11 companion for Codex activity and rate limit
 
 An offline Windows utility that extracts text columns from PDFs, supports multi-page review, and safely types rows into desktop applications.
 
-- Character-coordinate extraction, multi-page review, reusable selection templates, saved key sequences, bounded row input, and optional date-aware Double Enter.
+- Character-coordinate extraction, multi-page review, reusable selection templates, one-key capture for custom sequences, bounded row input, and contextual review.
 - English / Simplified Chinese interface; Windows CI verifies native SendInput, global hotkeys, GUI regression cases and packaged startup.
 
-`Python` `Tkinter` `PDFium` `Win32 API` `PyInstaller` · [v0.3.0 Windows release](https://github.com/TomTang701/PDF-Auto-Input/releases/tag/v0.3.0)
+`Python` `Tkinter` `PDFium` `Win32 API` `PyInstaller` · [v0.3.1 Windows release](https://github.com/TomTang701/PDF-Auto-Input/releases/tag/v0.3.1)
 
 ## Project previews
 
