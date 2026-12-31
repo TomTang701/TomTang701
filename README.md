@@ -70,7 +70,7 @@ A local-first Windows utility that extracts text columns from PDFs, supports mul
 - Guarded keyboard entry with custom sequences and interrupted-row progress markers.
 - English / Simplified Chinese responsive desktop workspace, four persistent visual themes, bilingual offline guide, and checksum-verified standalone updates. Windows CI covers physical mouse/keyboard input, window-size regressions, and bilingual prior-version update/restart.
 
-`Python` `Tkinter` `PDFium` `Win32 API` `PyInstaller` · [v0.9.1 Windows release](https://github.com/TomTang701/PDF-Auto-Input/releases/tag/v0.9.1)
+`Python` `Tkinter` `PDFium` `Win32 API` `PyInstaller` · [v0.9.2 Windows release](https://github.com/TomTang701/PDF-Auto-Input/releases/tag/v0.9.2)
 
 ## Project previews
 
