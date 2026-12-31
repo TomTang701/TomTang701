@@ -69,7 +69,7 @@ An offline Windows utility that extracts text columns from PDFs, supports multi-
 - Character-coordinate extraction, multi-page review, reusable selection templates, one-key capture for custom sequences, bounded row input, and contextual review.
 - English / Simplified Chinese interface; Windows CI verifies native SendInput, global hotkeys, GUI regression cases and packaged startup.
 
-`Python` `Tkinter` `PDFium` `Win32 API` `PyInstaller` · [v0.3.2 Windows release](https://github.com/TomTang701/PDF-Auto-Input/releases/tag/v0.3.2)
+`Python` `Tkinter` `PDFium` `Win32 API` `PyInstaller` · [v0.4.0 Windows release](https://github.com/TomTang701/PDF-Auto-Input/releases/tag/v0.4.0)
 
 ## Project previews
 
